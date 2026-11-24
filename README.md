@@ -38,6 +38,7 @@ This is a collaboration protocol, not a clinical assessment or treatment program
 | [Task brief](templates/task-brief.md) | A useful outcome within human boundaries |
 | [Decision card](templates/decision-card.md) | A small, clear choice with a genuine pause option |
 | [Small tasks, bounded human demand](notes/claude-agent-os-human-demand.md) | Lessons from Kamil Matysik's Claude Agent OS and our human-first additions |
+| [Instruction hygiene and deterministic guardrails](notes/instruction-hygiene-and-knowledge-base.md) | Keeping agent `.md` files small, conflict-free, and enforced by code instead of repeated reminders |
 | [Sources](SOURCES.md) | Origins, scope, and specialist technical references |
 | [Contributing](CONTRIBUTING.md) | Improve the protocol without adding pressure or surveillance |
 
