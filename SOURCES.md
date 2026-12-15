@@ -51,6 +51,22 @@ The driver-attention comparison is a design analogy only. Our proposed check-ins
 
 For the distinction between authentication and the surrounding authorization design, consult [NIST SP 800-63B-4: Authenticators](https://pages.nist.gov/800-63-4/sp800-63b/authenticators/), consulted on 2026-10-16. NIST states that manually entered OTP outputs are not phishing-resistant. NIST is cited for authentication properties, not as an endorsement of our trusted-person agreement or as evidence that it protects mental health. The release policy, privacy boundaries, and recovery requirements are this project's proposals.
 
+## Marek Skała: cognitive atrophy, personalization drift, and shared reality
+
+Source: an opinion column by Marek Skała, *„Głupiejemy. Poziom IQ zwyczajnie spada”. Wykorzystanie AI w firmach prowadzi do absurdów, a kompetencje zanikają [OPINIA]*, published 2026-11-24 (Ringier Axel Springer Polska / Onet / Forbes Poland), supplied in full as a PDF by the project owner and consulted on 2026-12-13. A canonical URL has not been verified, and the supplied PDF is not redistributed.
+
+Relevant themes include Natalia Hatalska's observation from the European Forum for New Ideas (EFNI) that identical inputs yield substantially different AI analyses depending on who asks and what the chat has learned; a theoretical workshop scenario where three departments record weekly meetings into separate AI chats, lose meeting attention, and end up with three conflicting summaries and weakened manual synthesis skills; and a critique of bureaucratic „Tower of Babel” jargon that obscures concrete facts.
+
+Evidence boundary: this is an opinion column based on anecdotes, a theoretical workshop case, and unverified adoption estimates (such as 8% official vs. >50% unofficial employee AI use in Poland). Its claim about declining IQ is journalistic opinion rather than clinical or psychometric evidence. Our version 2.4 additions (hypothesis-first prompting for open tasks, clean-slate checks, reasoning-trace audits, protecting independent drafts, plain language, and shared team decision logs) are our own protocol design proposals inspired by these risks, not empirical claims or endorsements.
+
+## Liu et al. (npj Digital Medicine): textual priors and suppressed uncertainty
+
+Source: Anchen Liu, Weizao Wu, Ran Huang, Dean Ta, & Xin Ma, *Clinical textual priors shift ultrasound interpretations and suppress expressed uncertainty in multimodal large language models*, *npj Digital Medicine* (Article in Press, 2026), DOI: [10.1038/s41746-026-03609-y](https://doi.org/10.1038/s41746-026-03609-y), consulted on 2026-12-15. The article is open access under CC-BY-NC-ND 4.0; the original text and figures are not redistributed or adapted here.
+
+In a controlled within-image experiment on unchanged ultrasound images (780 BUSI breast images and 375 CAMUS single-frame cardiac images), GPT-5.4 (`gpt-5.4-2026-03-05`, temperature 0, 11 conditions, 12,705 outputs vs. an image-emphasis comparator) shifted 36.7% and 55.9% of BUSI labels under weak and strong reassuring priors, and 21.0% and 54.2% under weak and strong alarm priors. In CAMUS, where the baseline returned `uncertain` for almost all single frames, both authority-framed conditions converted `uncertain` outputs into definite labels in 99.5% of all frames without ensuring correctness. A DeepSeek replication including an instruction-matched neutral comparator showed 30.6% and 80.4% BUSI shifts and 65.1% and 82.1% CAMUS shifts under strong reassuring and alarm cues.
+
+Evidence boundary: this is a controlled experiment on public ultrasound datasets rather than prospective clinical outcomes or non-medical audit tasks. CAMUS measured expressed uncertainty or abstention (`uncertain` label selection) rather than calibrated probability, and the GPT arm did not evaluate an instruction-matched neutral comparator (evaluated only in DeepSeek). The study does not establish that accurate domain context should be discarded; it supports separating primary-evidence review from prior verdicts and authority cues and preserving abstention, documented in [Blind-first evidence and preserved uncertainty](notes/blind-first-evidence-and-uncertainty.md).
+
 ## Evidence and limits
 
 The protocol was prepared with AI assistance and expresses practices to evaluate. It has not been validated as a mental health intervention. Do not claim that it prevents burnout, diagnoses distress, or treats illness.

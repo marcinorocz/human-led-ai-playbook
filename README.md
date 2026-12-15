@@ -26,6 +26,7 @@ No daily reporting ritual, health disclosure, or productivity streak is required
 - Rest, relationships, privacy, and the right to be unavailable.
 - Optional, pre-agreed time and spending pauses, with narrowly scoped trusted-person release and independent recovery.
 - Honest evidence and the ability to disagree with AI.
+- Cognitive hygiene, plain language, and shared factual records that guard against sycophantic or siloed AI outputs.
 - Practices for sharing work without transferring all coordination burden to a person.
 
 This is a collaboration protocol, not a clinical assessment or treatment program. It makes no claim to prevent or treat mental health conditions.
@@ -39,6 +40,8 @@ This is a collaboration protocol, not a clinical assessment or treatment program
 | [Decision card](templates/decision-card.md) | A small, clear choice with a genuine pause option |
 | [Small tasks, bounded human demand](notes/claude-agent-os-human-demand.md) | Lessons from Kamil Matysik's Claude Agent OS and our human-first additions |
 | [Instruction hygiene and deterministic guardrails](notes/instruction-hygiene-and-knowledge-base.md) | Keeping agent `.md` files small, conflict-free, and enforced by code instead of repeated reminders |
+| [Cognitive hygiene and shared reality](notes/cognitive-hygiene-and-shared-reality.md) | Protecting independent thinking, plain language, and shared team facts against sycophantic drift |
+| [Blind-first evidence and preserved uncertainty](notes/blind-first-evidence-and-uncertainty.md) | Empirical case study (*npj Digital Medicine*, 2026) on textual priors, authority cues, and two-pass blind review |
 | [Sources](SOURCES.md) | Origins, scope, and specialist technical references |
 | [Contributing](CONTRIBUTING.md) | Improve the protocol without adding pressure or surveillance |
 

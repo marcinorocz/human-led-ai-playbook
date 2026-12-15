@@ -14,11 +14,11 @@ Use only when a human decision is genuinely required (One-Way Door / Irreversibl
 
 **Quality at Source (TQM Pre-flight):** Automated tests, linter, or sanity checks executed prior to this request. Never ask the person to catch mechanical defects.
 
-**External Audit / Counter-Perspective (For One-Way Doors):** Independent verification, critique from an alternative model/source, or devil's advocate check to avoid single-model echo chambers.
+**External Audit / Counter-Perspective (For One-Way Doors):** Independent verification, critique from an alternative model/source, or a clean-slate check (evaluating strictly on facts independent of prior preferences, with at least 3 concrete counterarguments or failure modes) to avoid single-model echo chambers and personalization drift. For raw evidence reviews, prefer a blind-first read stripped of prior verdicts and authority cues, preserving “uncertain” where evidence is insufficient.
 
 **Two-Minute Actionable Handover:** Single command or immediate observable check for the person to verify state in < 2 minutes (no blind diff inspections).
 
-**What we know:** Key evidence, material uncertainty, and what has not been checked. Link supporting detail where available.
+**What we know:** Key evidence, 2–3 load-bearing assumptions, 1–2 practical failure points, material uncertainty, and what has not been checked. Link supporting detail where available.
 
 **Recovery:** Can this be reversed, by whom, and with what known limits or cost? State when unknown.
 
